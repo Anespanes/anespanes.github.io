@@ -26,8 +26,6 @@ header {
 
 main {
     min-height: 100vh;
-    
-
 }
 
 .menumain{
@@ -82,23 +80,47 @@ header nav a {
     
     background-color: whitesmoke;
     text-align: center;
+    
+    
+}
+.welcomeboximg{
 
+}
+
+.welcomebox{
+    padding: 10%;
+    aspect-ratio: 1/1;
+
+    p.top{
+        margin-bottom: 12px;
+    }
+
+    p.description{
+        
+    }
+
+    h1{
+        margin-bottom: 12px;
+        
+    }
     
 }
 
-.welcome h1{
-    margin-top: 12px;
-}
 
 .mainmenubutton{
-    padding: 2.5% 20%;
+    padding: 2.5% 10%;
     font-size: 20px;
     background-color: #8b2525;
     font-weight: bolder;
     color: white;
     border: 3px solid #8b2525;
     border-radius: 10px;
+    margin-top: 20px;
+    
 }
+
+
+
 
 
 
@@ -186,10 +208,7 @@ nav a:hover {
 
 }
 
-h1{
-    justify-self: center;
-    margin-bottom: 16px;
-}
+
 
 
 
@@ -220,10 +239,14 @@ h4{
 
 .imgBox {
     aspect-ratio: 1/ 1;
+    
 }
 
 .logo {
     width: 100px;
+    justify-content: center;
+    align-self: center;
+    place-items: center;
 }
 
 .footer {
