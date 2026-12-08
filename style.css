@@ -5,15 +5,13 @@
     scroll-behavior: smooth;
 }
 
-html {
+html, body {
     scroll-behavior: smooth;
     background-color: #8b2525;
 
-    body {
-        background-color: white;
-    }
+    /* IOS/Mobile Overscroll */
+    overscroll-behavior-y: none;
 }
-
 
 /* Allmän */
 
@@ -32,6 +30,7 @@ header {
 
 main {
     min-height: 50vh;
+    background-color: white;
 }
 
 
