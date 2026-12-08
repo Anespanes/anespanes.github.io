@@ -399,10 +399,23 @@ p {
 .Jackpictures{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-
     padding: 3%;
     min-height: 200vh;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 .Jack .imgBox img{
     display: block; 
