@@ -7,10 +7,7 @@
 
 html, body {
     scroll-behavior: smooth;
-    background-color: #8b2525;
-
-    /* IOS/Mobile Overscroll */
-    overscroll-behavior-y: none;
+    background-color: #8b2525; 
 }
 
 /* Allmän */
@@ -24,7 +21,7 @@ footer {
 header {
     background-color: #8b2525;
     padding: 5%;
-
+    
 
 }
 
@@ -35,7 +32,7 @@ main {
 
 
 
-.menumain {
+.menumain{
     padding: 3%;
 }
 
@@ -46,6 +43,7 @@ footer {
     min-height: 50vh;
     padding: 5%;
     object-fit: cover;
+    border-bottom: none;
 
 }
 
@@ -61,7 +59,7 @@ footer {
 /* Header */
 
 .headerdiv {
-    display: grid;
+    display:grid;
     justify-content: center;
 }
 
@@ -69,7 +67,7 @@ footer {
     width: 100px;
     justify-self: center;
     padding-bottom: 12px;
-
+    
 }
 
 .logo img {
@@ -114,28 +112,30 @@ header nav a {
 
 /* index.html Main */
 
-.welcome {
+.welcome{
     text-align: center;
 }
 
-.welcomebox {
+.welcomebox{
     padding: 10%;
     aspect-ratio: 1/1;
 
-    p.top {
+    p.top{
         margin-bottom: 12px;
     }
 
-    p.description {}
-
-    h1 {
-        margin-bottom: 12px;
-
+    p.description{
+        
     }
 
+    h1{
+        margin-bottom: 12px;
+        
+    }
+    
 }
 
-.mainmenubutton {
+.mainmenubutton{
     padding: 2.5% 10%;
     font-size: 20px;
     background-color: #8b2525;
@@ -144,39 +144,39 @@ header nav a {
     border: 3px solid #8b2525;
     border-radius: 10px;
     margin-top: 20px;
-
+    
 }
 
 
 /* Contact.html Main */
 
-.contact {
-    padding: 3%;
+.contact{
+    padding: 3%; 
 }
 
-.contact h2 {
+.contact h2{
     margin-bottom: 12px;
     margin-top: 12px;
-
+    
 }
 
-.contactinfo {
+.contactinfo{
     background-color: whitesmoke;
     padding: 3%;
     margin-bottom: 12px;
-
+    
 }
 
-.workinghours {
+.workinghours{
     text-align: center;
     margin-bottom: 50px;
 }
 
-.sociallogo .imgBox {
+.sociallogo .imgBox{
     aspect-ratio: auto;
 }
 
-.sociallogo .imgBox a {
+.sociallogo .imgBox a{
     display: inline-block;
     width: 40px;
     height: 40px;
@@ -198,13 +198,13 @@ header nav a {
 
 /* Search Funktion */
 
-.categoriesbutton {
+.categoriesbutton{
     text-align: center;
     margin-bottom: 10px;
 }
+    
 
-
-.categoriesbutton button {
+.categoriesbutton button{
     border: none;
     background-color: transparent;
     font-size: 15px;
@@ -212,10 +212,10 @@ header nav a {
     margin: 1px;
 }
 
-.categoriesbutton button:focus {
+.categoriesbutton button:focus{
     text-decoration: underline;
-
-
+    
+    
 }
 
 
@@ -307,14 +307,12 @@ img {
 
 
 
-
-
 /* Cards element i Menu HTML */
 .card {
-    max-width: 500px;
-    margin: 20px auto;
-    background: white;
-    box-shadow: 0 0 20px #cccbcb;
+  max-width: 500px;
+  margin: 20px auto;
+  background: white;
+  box-shadow: 0 0 20px #cccbcb;
 }
 
 .header {
@@ -322,25 +320,24 @@ img {
 }
 
 .content {
-    padding: 25px;
-    text-align: center;
+  padding: 25px;
+  text-align: center;
 }
 
 .cards h2 {
-    margin-bottom: 15px;
-    text-transform: uppercase;
-    color: #000000;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  color: #000000;
 }
 
 p {
-    line-height: 1.5;
+  line-height: 1.5;
 }
-
-.content p {
+.content p{
     margin-bottom: 2px;
 }
 
-.categorys {
+.categorys{
     text-decoration: underline;
 }
 
@@ -358,31 +355,30 @@ p {
 /* Footer Text */
 
 
-.footertitle {
+.footertitle{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     text-align: center;
     color: white;
     padding-bottom: 12px;
 
-    h2 {
+    h2{
         margin-bottom: 8px;
     }
 }
 
-.footertitle a {
+.footertitle a{
     color: white;
     margin-bottom: 4px;
 }
 
-.footertitle h2 {
+.footertitle h2{
     text-decoration: underline;
     color: b
 }
 
 
-.copyright,
-.top a {
+.copyright, .top a{
     text-align: center;
     font-size: 13px;
     font-weight: 500;
@@ -396,12 +392,12 @@ p {
 
 /* Secret Jack */
 
-.Jack {
+.Jack{
     text-align: center;
     text-decoration: underline crimson;
 }
 
-.Jackpictures {
+.Jackpictures{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
 
@@ -409,16 +405,10 @@ p {
     min-height: 200vh;
 }
 
-.Jack .imgBox img {
-    display: block;
-    max-width: 100%;
+.Jack .imgBox img{
+    display: block; 
+    max-width: 100%; 
     height: auto;
-}
-
-.waveingjack .imgBox {
-    height: 100%;
-    width: 100%;
-
 }
 
 
@@ -432,15 +422,35 @@ p {
 
 /* About Us */
 
-.faq {
+.faq{
     background-color: whitesmoke;
     padding: 3%;
     margin-bottom: 12px;
 
+    
 
-    h2 {
-        text-align: left;
+
+    .menuButton{
+        border: none;
+        font-size: 2rem;
+        
+        
     }
 
-    button {}
+    h2{
+        text-align: left;
+        text-decoration: underline;
+    }
+
+    h4, h5{
+        margin-top: 8px;
+    }
+
+    button{
+        
+    }
 }
+
+
+
+

@@ -1,10 +1,7 @@
-function toggleFooter() {
-    document.querySelector("nav.footerblock").classList.toggle("hidden")
+function toggleMenu() {
+    document.querySelector(".awnser").classList.toggle("hidden")
 }
 
-function toggleMenu() {
-    document.querySelector("nav").classList.toggle("hidden")
-}
 
 
 function normalizeText(text) {
