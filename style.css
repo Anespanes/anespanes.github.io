@@ -30,6 +30,12 @@ main {
     background-color: white;
 }
 
+header, main, footer{
+    border-bottom: none;
+    border-right: none;
+    border-left: none;
+}
+
 
 
 .menumain{
@@ -43,7 +49,7 @@ footer {
     min-height: 50vh;
     padding: 5%;
     object-fit: cover;
-    border-bottom: none;
+    
 
 }
 
