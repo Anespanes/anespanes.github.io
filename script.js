@@ -1,5 +1,5 @@
-function toggleMenu() {
-    document.querySelector(".awnser").classList.toggle("hidden")
+function toggleMenu(button) {
+    button.nextElementSibling.classList.toggle("hidden");
 }
 
 
