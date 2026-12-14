@@ -94,7 +94,7 @@ header nav a {
 
 .welcomebox {
     padding: 10%;
-    aspect-ratio: 1/1;
+    aspect-ratio: 2/1;
 
     p.top {
         margin-bottom: 12px;
@@ -134,15 +134,15 @@ header nav a {
     margin-bottom: 12px;
 }
 
-.websiteinfo{
+.websiteinfo {
     background-color: whitesmoke;
     padding: 3%;
     margin-bottom: 12px;
 
-    a{
-       text-decoration: none; 
-       color: #8b2525;
-       font-size: 16px;
+    a {
+        text-decoration: none;
+        color: #8b2525;
+        font-size: 16px;
     }
 }
 
@@ -162,12 +162,12 @@ header nav a {
 
 /* Search Funktion */
 
-input{
+input {
     width: 100%;
 }
-    
 
-.menutitle{
+
+.menutitle {
     text-align: center;
     margin-top: 2%;
 }
@@ -188,7 +188,7 @@ input{
     font-weight: bold;
     margin: 1px;
 
-    a:hover{
+    a:hover {
         cursor: pointer;
     }
 }
@@ -285,7 +285,7 @@ input{
 
 .padding {
     padding: 2%;
-    
+
 
     h2 {
         text-align: center;
@@ -321,31 +321,71 @@ input{
 
 
 /* IPAD */
-@media(min-width:680px){
+@media(min-width:680px) {
 
-    main, footer{
+    main,
+    footer {
         width: 70%;
         margin: 0 auto;
         border: none;
     }
 
-    main{
+    main {
         border-radius: 20px;
     }
-    .mainmenubuttons{
-        display:grid;
+
+    .mainmenubuttons {
+        display: grid;
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .welcomebox{
+    .welcomebox {
         aspect-ratio: 2/1;
     }
 }
 
 
 /* 1080p */
-@media(min-width:1080px){
+@media(min-width:1080px) {
+
+    main {
+        width: 90%;
+    }
+
+    .welcomebox {
+        padding: 4%;
+        aspect-ratio: 4/1;
+    }
+
+    .welcome .imgBox img {
+        aspect-ratio: 2/1;
+        object-fit: contain;
+        align-self: right;
+    }
 
 
+    .menumain {
+        display: grid;
+        place-items: center;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        width: 90%;
+        gap: 2rem;
+
+    }
+
+
+}
+
+/* 1440p / 2k */
+@media(min-width:1440px) {
+
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
 
 }
