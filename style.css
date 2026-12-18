@@ -53,10 +53,11 @@ nav a {
     text-decoration: none;
     color: wheat;
     font-weight: 600;
+    transition: color 0.2s linear;
 }
 
 nav a:hover {
-    color: blue;
+    color: rgb(41, 35, 35);
 }
 
 
@@ -116,6 +117,10 @@ header nav a {
     margin-top: 20px;
 }
 
+.mainmenubutton:hover {
+    cursor: pointer;
+}
+
 
 /* Contact.html Main */
 
@@ -141,8 +146,13 @@ header nav a {
 
     a {
         text-decoration: none;
-        color: #8b2525;
-        font-size: 16px;
+        color: #000000;
+        font-size: 22px;
+        transition: color 0.5s linear;
+    }
+
+    a:hover {
+        color: #ff0000;
     }
 }
 
@@ -187,10 +197,10 @@ input {
     font-size: 15px;
     font-weight: bold;
     margin: 1px;
+}
 
-    a:hover {
-        cursor: pointer;
-    }
+.categoriesbutton button:hover {
+    cursor: pointer;
 }
 
 .categoriesbutton button:focus {
@@ -205,8 +215,8 @@ input {
     margin: 20px auto;
     background: white;
     box-shadow: 0 0 20px #cccbcb;
+    transition: transform 0.3s linear
 }
-
 .header {
     height: 300px;
 }
@@ -260,25 +270,32 @@ input {
 }
 
 
-/* Secret Jack */
+/* Jack */
 
-.Jack {
-    text-align: center;
-    text-decoration: underline crimson;
-}
-
-.Jackpictures {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    padding: 3%;
-    min-height: 200vh;
-}
-
-.Jack .imgBox img {
+.video {
     display: block;
-    max-width: 100%;
-    height: auto;
+    padding: 5%;
+    margin: auto;
+
+
+    video {
+        border: 2px solid black;
+        border-radius: 12px;
+        box-shadow: 0 0 20px #cccbcb;
+        object-fit: cover;
+    }
 }
+
+.jacktillotelse {
+    a {
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        color: black;
+    }
+}
+
+
 
 
 /* About Us */
@@ -299,6 +316,7 @@ input {
     align-items: center;
     background-color: whitesmoke;
     padding: 2%;
+    border-radius: 12px;
 
     .menuButton {
         border: none;
@@ -358,11 +376,10 @@ input {
     }
 
     .welcome .imgBox img {
-        aspect-ratio: 2/1;
+        aspect-ratio: 3/1;
         object-fit: contain;
-        align-self: right;
+        place-items: right;
     }
-
 
     .menumain {
         display: grid;
@@ -375,6 +392,38 @@ input {
         width: 90%;
         gap: 2rem;
 
+    }
+
+    .footerimg {
+        display: none;
+    }
+
+    .welcome .crackedjack .imgBox img {
+        aspect-ratio: 3/1;
+        max-width: 1000px;
+        float: right;
+    }
+
+    .pointingjack .imgBox img {
+        max-width: 800px;
+        align-items: center;
+        margin: auto;
+        display: block;
+
+    }
+
+    .contactinfo {
+        background-color: whitesmoke;
+        padding: 1.5%;
+        margin-bottom: 12px;
+    }
+
+    .websiteinfo {
+        padding: 1.5%;
+    }
+
+    .padding{
+        padding: 1%;
     }
 
 
