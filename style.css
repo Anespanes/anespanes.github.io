@@ -36,9 +36,6 @@ footer {
     background-color: #8b2525;
     min-height: 0;
     padding: 5%;
-
-
-
 }
 
 img {
@@ -235,6 +232,8 @@ input {
 
 .header {
     height: 300px;
+
+    
 }
 
 .content {
@@ -279,6 +278,7 @@ input {
 .footertitle a {
     color: white;
     margin-bottom: 4px;
+    
 }
 
 .copyright,
@@ -348,6 +348,11 @@ input {
     border-radius: 12px;
     display: grid;
     text-align: left;
+
+
+    summary:hover{
+        cursor: pointer;
+    }
 
     h4{
         text-align: center;
