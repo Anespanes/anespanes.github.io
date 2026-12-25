@@ -149,8 +149,6 @@ header nav a {
     border-radius: 12px;
 
     a {
-        text-decoration: none;
-        color: black;
         font-weight: bolder;
     }
 }
@@ -338,40 +336,30 @@ input {
     h2 {
         text-align: center;
         margin-bottom: 8px;
+
     }
 }
 
-.faq {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
+
+.summary {
     background-color: whitesmoke;
+    text-align: center;
     padding: 2%;
     border-radius: 12px;
+    display: grid;
+    text-align: left;
 
 
-    .menuButton {
-        border: none;
-        font-size: 2rem;
-        background-color: transparent;
-        cursor: pointer;
-    }
-
-    h2 {
-        text-align: center;
-    }
-
-    .awnser {
-        text-align: center;
-        padding: 2px;
-        grid-column: 1 / -1;
 
 
-        button.mainmenubutton {
-            padding: 1.5% 5%;
-        }
-    }
+
 }
+
+
+
+
+
+
 
 
 
@@ -466,7 +454,15 @@ input {
 
     .padding {
         padding: 1%;
+
+        h2 {
+            text-align: center;
+            margin-bottom: 8px;
+            margin-bottom: 32px;
+        }
     }
+
+    
 
 
     button.mainmenubutton {
@@ -474,7 +470,24 @@ input {
     }
 
 
+    .summary {
+        background-color: whitesmoke;
+        text-align: center;
+        padding: 1.5%;
+        border-radius: 12px;
+        display: grid;
+        text-align: left;
+
+
+    }
+
+
+
+
+
 }
+
+
 
 /* 1440p / 2k */
 @media(min-width:1440px) {
