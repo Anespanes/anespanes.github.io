@@ -349,7 +349,18 @@ input {
     display: grid;
     text-align: left;
 
+    h4{
+        text-align: center;
+    }
 
+    details{
+        
+        .mainmenubutton{
+            display: block;
+            margin: auto;
+            margin-top: 12px;
+        }
+    }
 
 
 
