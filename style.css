@@ -12,7 +12,7 @@ body {
     background-color: #8b2525;
     overscroll-behavior-x: contain;
     min-height: auto;
-    border: none;
+    
 
 }
 
@@ -36,6 +36,10 @@ footer {
     border: 1px solid;
     background-color: #8b2525;
     padding: 5%;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+
 
     a {
         justify-self: center;
