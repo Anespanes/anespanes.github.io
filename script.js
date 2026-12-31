@@ -17,35 +17,51 @@ function handleKeyUp() {
 function contentSearch(s) {
 
     s = normalizeText(s);
+    const divs = document.querySelectorAll(".content");
+    divs.forEach(div => div.parentElement.classList.remove("hidden"));
 
-    const cards = document.querySelectorAll(".card");
-    const categories = document.querySelectorAll(".categorys");
+    divs.forEach(div => {
 
-    cards.forEach(card => {
+        const h2 = div.children[0].innerText;
+        const p = div.children[1].innerText;
+        const cl = div.classList[1];
 
-        const namn = normalizeText(card.querySelector("h2").innerText);
-        const text = normalizeText(card.querySelectorAll("p")[0].innerText);
-        const kategori = card.querySelector(".content").classList[1];
+        const r1 = normalizeText(h2).search(s);
+        const r2 = normalizeText(p).search(s);
+        const r3 = normalizeText(cl).search(s);
 
-        if (s === "" || namn.startsWith(s) || text.startsWith(s) || kategori === s) {
-            card.classList.remove("hidden");
-        } else {
-            card.classList.add("hidden");
+        if (r1 < 0 && r2 < 0 && r3 < 0) {
+            div.parentElement.classList.add("hidden");
         }
-
     });
+
+    // Döljer rubriker som inte visas!
+    const categories = document.querySelectorAll(".categorys");
 
     categories.forEach(category => {
 
-        const namn = normalizeText(category.innerText);
+        category.classList.remove("hidden");
 
-        if (s === "" || namn.includes(s)) {
-            category.classList.remove("hidden");
-        } else {
+        const list = category.nextElementSibling;
+        const visibleCard = list.querySelector(".card:not(.hidden)");
+
+        if (!visibleCard) {
             category.classList.add("hidden");
         }
-
     });
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
