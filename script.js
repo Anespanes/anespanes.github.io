@@ -1,7 +1,3 @@
-function toggleMenu(button) {
-    button.nextElementSibling.classList.toggle("hidden");
-}
-
 
 
 function normalizeText(text) {
@@ -51,3 +47,5 @@ function contentSearch(s) {
 
     });
 }
+
+
