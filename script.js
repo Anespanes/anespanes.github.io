@@ -1,5 +1,5 @@
 
-
+// Översätter Bosniska bokstäver till Svenska för sökfältet!
 function normalizeText(text) {
     return text.toLowerCase()
         .normalize("NFD")
@@ -50,8 +50,6 @@ function contentSearch(s) {
         }
     });
 }
-
-
 
 
 
